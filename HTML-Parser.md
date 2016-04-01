@@ -1,0 +1,1 @@
+In order to determine what contexts to sanitize input for, we must have a way to determine the context in the first place. This job is controlled by the HTML parser included in PHP-CSAS. This parser comes from [Google's CTemplate project](https://github.com/OlafvdSpek/ctemplate).
