@@ -1,1 +1,1 @@
-Welcome to the php-csas wiki!
+Welcome to the home of the PHP-CSAS documentation.
