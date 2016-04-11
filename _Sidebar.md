@@ -4,6 +4,6 @@
 
 # Technical Details
 
-[Adding Sanitizers]()
+[Adding Sanitizers](https://github.com/php-csas/php-csas/wiki/Adding-Sanitizers)
 
-[The HTML Parser]
+[The HTML Parser](https://github.com/php-csas/php-csas/wiki/HTML-Parser)
