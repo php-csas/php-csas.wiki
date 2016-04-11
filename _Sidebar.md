@@ -1,6 +1,6 @@
 # Using PHP-CSAS
 
-[Getting Started]()
+[Getting Started](https://github.com/php-csas/php-csas/wiki/Getting-Started)
 
 # Technical Details
 
