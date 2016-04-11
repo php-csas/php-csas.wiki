@@ -1,4 +1,4 @@
-Welcome to the home of the PHP-CSAS documentation. See pages on the right for links to individual pages of the documentation.
+Welcome to the home of the PHP-CSAS documentation. Here is a brief overview of each section. 
 
 ### Overview of Documentation
 - **Getting Started**: Installing, enabling and running PHP-CSAS.
