@@ -4,6 +4,8 @@
 
 [Getting Started](https://github.com/php-csas/php-csas/wiki/Getting-Started)
 
+[Testing](https://github.com/php-csas/php-csas/wiki/Testing)
+
 # Technical Details
 
 [Adding Sanitizers](https://github.com/php-csas/php-csas/wiki/Adding-Sanitizers)
