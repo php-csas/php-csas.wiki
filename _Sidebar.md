@@ -8,6 +8,8 @@
 
 # Technical Details
 
+[Semantics](https://github.com/php-csas/php-csas/wiki/Semantics)
+
 [Adding Sanitizers](https://github.com/php-csas/php-csas/wiki/Adding-Sanitizers)
 
 [The HTML Parser](https://github.com/php-csas/php-csas/wiki/HTML-Parser)
