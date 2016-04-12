@@ -8,7 +8,7 @@ Welcome to the home of the PHP-CSAS documentation. Here is a brief overview of e
 - **Testing**: Running tests, test results, contributing.
 - **Licensing**: Licensing and third party licenses.
 
-#### Technical
+#### Technical Details
 
 - **Semantics**: How it works and why.
 - **Adding Sanitizers**: Instructions on how to add your own additional sanitizers to PHP-CSAS.
