@@ -2,5 +2,6 @@ Welcome to the home of the PHP-CSAS documentation. Here is a brief overview of e
 
 ### Overview of Documentation
 - **Getting Started**: Installing, enabling and running PHP-CSAS.
+- **Testing**: Running tests, test results, contributing.
 - **Adding Sanitizers**: Instructions on how to add your own additional sanitizers to PHP-CSAS.
 - **The HTML Parser**: Details on the HTML parser included in PHP-CSAS.
