@@ -1,6 +1,6 @@
 # [Home](https://github.com/php-csas/php-csas/wiki)
 
-## Using PHP-CSAS
+### Using PHP-CSAS
 
 [Getting Started](https://github.com/php-csas/php-csas/wiki/Getting-Started)
 
@@ -8,7 +8,7 @@
 
 [Licensing](https://github.com/php-csas/php-csas/wiki/Licensing)
 
-## Technical Details
+### Technical Details
 
 [Semantics](https://github.com/php-csas/php-csas/wiki/Semantics)
 
