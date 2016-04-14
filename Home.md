@@ -12,13 +12,18 @@ Here is a brief overview of each section.
 
 #### Using PHP-CSAS
 
-- **Getting Started**: Installing, enabling and running PHP-CSAS.
-- **Testing**: Running tests, test results, contributing.
-- **Licensing**: Licensing and third party licenses.
+[Getting Started](https://github.com/php-csas/php-csas/wiki/Getting-Started) - Installing, enabling and running PHP-CSAS.
+
+[Testing](https://github.com/php-csas/php-csas/wiki/Testing) - Running tests, test results, contributing.
+
+[Licensing](https://github.com/php-csas/php-csas/wiki/Licensing) - Licensing and third party licenses.
 
 #### Technical Details
 
-- **File Structure**: What source files exist in this extension.
-- **Semantics**: How it works and why.
-- **Adding Sanitizers**: Instructions on how to add your own additional sanitizers to PHP-CSAS.
-- **The HTML Parser**: Details on the HTML parser included in PHP-CSAS.
+[Semantics](https://github.com/php-csas/php-csas/wiki/Semantics) - How it works and why.
+
+[Adding Sanitizers](https://github.com/php-csas/php-csas/wiki/Adding-Sanitizers) - Instructions on how to add your own additional sanitizers to PHP-CSAS.
+
+[The HTML Parser](https://github.com/php-csas/php-csas/wiki/HTML-Parser) - Details on the HTML parser included in PHP-CSAS.
+
+[Source Files](https://github.com/php-csas/php-csas/wiki/Source-Files) - What source files exist in this extension.
