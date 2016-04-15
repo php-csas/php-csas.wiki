@@ -6,6 +6,8 @@
 
 [Testing](https://github.com/php-csas/php-csas/wiki/Testing)
 
+[Compatibility](https://github.com/php-csas/php-csas/wiki/Compatibility)
+
 [Licensing](https://github.com/php-csas/php-csas/wiki/Licensing)
 
 ### Technical Details
