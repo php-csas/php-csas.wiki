@@ -4,7 +4,7 @@ url_general_sanitize - sanitizes url general attributes
 
 `$string html_unquoted_sanitize(string $string)`
 
-replaces special characters with special meaning to URLs's with an escape character equivalent.
+replaces special characters with special meaning to URLs with an escape character equivalent.
 
 ###Parameters
 string
