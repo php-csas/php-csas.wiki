@@ -9,7 +9,7 @@ We are building off of the work done by previous leaders in this field, includin
 We developed this extension solely on *PHP 5.4.45* and *Ubuntu 14.04*. Mileage may vary for other versions and systems.
 
 ### Background of Project
-This project is the senior thesis project for five students (@jaredmichaelsmith, @kylebshr, @josconno, @traviswork) at the University of Tennessee, Knoxville, sponsored by the Advanced Security Initiatives Group at Cisco Systems.
+This project is the senior thesis project for five students (@jaredmichaelsmith, @kylebshr, @josconno, @traviswork, and @davpcunn) at the University of Tennessee, Knoxville, sponsored by the Advanced Security Initiatives Group at Cisco Systems.
 
 ### Overview of Documentation
 
