@@ -19,7 +19,7 @@ An untrusted string remains that way until it comes time to output the string to
 ## The Sanitization Functions
 A string determined to be dangerous is run through a specific sanitizer function. First the extension must determine whether a string is dangerous and in what way. This is done through patterns in the string and the current context of the html parser. If the string is found dangerous it is sent to the appropriate function in our sanitizer library.
 The sanitizer function then traverses the string replacing any unsafe characters with escape equivalents that will no be translated into unintended code. For instance, if a user submitted a post to a forum that contained html code, the html code bits would be replaced by safe equivalents and therefore, the browser won't interpret it as part of the website's formatting but just the text that was submitted. All without the need for explicit sanitization on the part of the server. It's handled automatically.
-#Currently Supported Sanitizers:
+###Currently Supported Sanitizers:
 As it currently stands CSAS supports the following auto sanitization:
 
 * html attributes both quoted and unquoted
