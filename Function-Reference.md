@@ -11,7 +11,7 @@ Despite most of CSAS's work happening in the background it does currently offer 
 
 * [csas_mark_safe](http://github.com/php-csas/php-csas/wiki/csas_mark_safe)
 
-* [csas_mark_unsafe](http://github.com/php-csas/php-csas/wiki/csas_mark_safe)
+* [csas_mark_unsafe](http://github.com/php-csas/php-csas/wiki/csas_mark_unsafe)
 
 ###Sanitizer functions
 
