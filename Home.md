@@ -23,6 +23,8 @@ Here is a brief overview of each section.
 
 [Licensing](https://github.com/php-csas/php-csas/wiki/Licensing) - Licensing and third party licenses.
 
+[Function Reference](https://github.com/php-csas/php-csas/wiki/Function-Reference)-Documentation for the php functions added by PHP-CSAS
+
 #### Technical Details
 
 [Semantics](https://github.com/php-csas/php-csas/wiki/Semantics) - How it works and why.
