@@ -1,5 +1,3 @@
-# Function Reference:
-
 Despite most of CSAS's work happening in the background it does currently offer a few functions that can be used in php functions:
 
 ##list of current functions added by PHP CSAS:
