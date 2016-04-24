@@ -1,4 +1,4 @@
-### How PHP-CSAS Works
+#How PHP-CSAS Works
 There are 4 main aspects of our app that provide the bulwark of CSAS's functionality:
 
 1. String Marking
@@ -35,13 +35,13 @@ New sanitizers can be added to the library as the potential contexts are expande
 Being able to overwrite functions was what allows our sanitization to be automatic. Several build in PHP function had to be overwritten in order to keep our extensions features happening in the background.Functions were generally overwritten by creating a sort of wrapper around the original function. The original function was stored away in a struct, and the new function takes its place in PHP's function table. To maintain implementation, the new functions typically call their overwritten counterparts, passing the parameters through and letting the old function do it's original processing. Outside of this function call, however, the new function does whatever operations it needs to in the context of CSAS. The kind of operations typically done is dependent on the type of function being overwritten.
 
 CSAS typically overwrites either input functions, string functions, or output functions.
-#Input Functions:
+###Input Functions:
 These functions typically take input from a source outside the program and generally output some sort of string. With these kinds of functions, CSAS passes the parameters through to the original implementation and after that returns marks the resulting string depending on the source of the input (determined by which function was called).
 
-#String functions
+###String functions
 These functions primarily deal with the modification of strings. They typically take a string and return a different string. An example of this is string concatenation, a function that produces a substring, conversion between a string and other types, or in some way modify the string and return a different string based on the results. Implementation for these kinds of overwriting functions is typically similar to Input functions. These functions typically try to maintain the markings between the inputted strings and the resulting strings. The assumption is that a string derived from an untrusted string should also not be trusted. They pass the parameters to their original functions, taking care of the non-CSAS related parts, before making sure to copy the untrusted markings of the input string onto the resulting string.
 
-#Output functions
+###Output functions
 The final type of functions that were overwritten dealt with sending string to the client. This is where CSAS makes decisions about a string. Because the string has to be sanitized before being sent to the client and then the html parser's context must be updated, these functions have to be re-implemented rather than serving as a wrapper around the base function. Typically these functions will perform whatever operations are appropriate for the function. Then when the string is ready to be evaluated for safety, the function calls our new write function, that sanitizes the string if necessary, prints to the client and updates the html parser's context.
 
 ##HTML Parser:
