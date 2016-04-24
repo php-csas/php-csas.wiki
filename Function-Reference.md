@@ -1,8 +1,8 @@
 Despite most of CSAS's work happening in the background it does currently offer a few functions that can be used in php functions:
 
-##list of current functions added by PHP CSAS:
+## List of current functions added by PHP CSAS:
 
-###String marking function:
+### String marking function:
 * [csas](https://github.com/php-csas/php-csas/wiki/csas)
 
 * [uncsas](http://github.com/php-csas/php-csas/wiki/uncsas)
@@ -13,7 +13,7 @@ Despite most of CSAS's work happening in the background it does currently offer 
 
 * [csas_mark_unsafe](http://github.com/php-csas/php-csas/wiki/csas_mark_unsafe)
 
-###Sanitizer functions
+### Sanitizer functions
 
 * [html_quoted_sanitize](http://github.com/php-csas/php-csas/wiki/html_quoted_sanitize)
 
