@@ -1,8 +1,8 @@
-html_quoted_sanitize - sanitizes html quoted attributes
+html_unquoted_sanitize - sanitizes html quoted attributes
 
 ###Description
 
-`$string html_quoted_sanitize(string $string)`
+`$string html_unquoted_sanitize(string $string)`
 
 replaces special characters with special meaning to unquoted HTML attributes with an escape character equivalent.
 
