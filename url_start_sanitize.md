@@ -5,11 +5,12 @@ url_start_sanitize - sanitizes url start attributes
 `$string url_start_sanitize(string $string)`
 
 purges any string that does not begin with one of the three accepted protocols:
-http:
 
-https:
+* http:
 
-mailto:
+* https:
+
+* mailto:
 
 ###Parameters
 string
