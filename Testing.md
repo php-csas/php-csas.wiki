@@ -17,10 +17,14 @@ From our profiler, we were able to determine that heavy use of potential XSS att
 You can contribute to our test suite in two primary ways:
 Expanding code coverage:
 1. Build a code coverage report using [gcov](https://wiki.php.net/doc/articles/writing-tests). This will help you get a better idea of what parts of our still need to be tested.
+
 2. Design a phpt test to isolate one of the uncovered sections of the extension. Currently this includes several parts of the html parser.
+
 3. Run the coverage report again with your test. If it expands the code coverage of the application, then please add it to the extension's test folder.
 
 Fixing a bug:
 1. Find a known bug raised as an issue to this extension.
+
 2. Design a test to isolate that bug, expecting to receive the output you would if the section wasn't bugged.
+
 3. Run the test to see if it reproduces the bug.
