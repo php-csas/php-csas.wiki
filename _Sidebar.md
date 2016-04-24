@@ -1,6 +1,6 @@
 # [Home](https://github.com/php-csas/php-csas/wiki)
 
-### Using PHP-CSAS
+## Quickstart
 
 [Getting Started](https://github.com/php-csas/php-csas/wiki/Getting-Started)
 
@@ -10,12 +10,17 @@
 
 [Licensing](https://github.com/php-csas/php-csas/wiki/Licensing)
 
-### Technical Details
+## Technical Details
 
 [Semantics](https://github.com/php-csas/php-csas/wiki/Semantics)
+
+[Function Reference and PHP API](https://github.com/php-csas/php-csas/wiki/Function-Reference)
+
+## Developing and Extending PHP-CSAS
+
+[Source File Overview](https://github.com/php-csas/php-csas/wiki/Source-Files)
 
 [Adding Sanitizers](https://github.com/php-csas/php-csas/wiki/Adding-Sanitizers)
 
 [The HTML Parser](https://github.com/php-csas/php-csas/wiki/HTML-Parser)
 
-[Source Files](https://github.com/php-csas/php-csas/wiki/Source-Files)
