@@ -4,7 +4,7 @@ We have tested PHP-CSAS with several frameworks that are able to run on PHP 5.4.
 |--------------------|----------------|------------|-------------------------------------------------------------------------------------------------------------------------------|
 | Wordpress | 4.5 | Yes | Yes, except for some HTMLPC data. For example, \<script\> was automatically sanitized, but \<b\> was not for a comment form.|
 | MediaWiki | 1.26.2 | Yes | Yes |
-| RoundCube Webmail | 1.15 | Yes | Manual testing shows that automatic sanitization is working. |
+| RoundCube Webmail | 1.15 | Yes | Yes, manual testing shows that automatic sanitization is working. |
 | Magneto | NT | NT | NT |
 | CakePHP | NT | NT | NT |
 | Symfony | NT | NT | NT |
