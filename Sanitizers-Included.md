@@ -8,4 +8,4 @@ PHP-CSAS includes sanitization functions for the following contexts, though more
 - URL GENERAL
 - URL QUERY
 
-See `sanitizers/sanitizers.c` for the implementations of these functions.
+See [`sanitizers/sanitizers.c`](https://github.com/php-csas/php-csas/blob/master/sanitizers/sanitizers.c) for the implementations of these functions.
