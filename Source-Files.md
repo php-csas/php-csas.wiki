@@ -5,3 +5,4 @@
 - `sanitizers/sanitizers.c`: Sanitizers used by PHP-CSAS on unsafe input.
 - `sanitizers/sanitizers.h`: C Header file for sanitizers.c.
 - `htmlparser/`: Contains the HTML parsing code.
+- `tests/`: Includes all of the tests written using [phpt](https://qa.php.net/write-test.php).
