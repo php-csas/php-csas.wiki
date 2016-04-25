@@ -1,18 +1,20 @@
 uncsas - mark a string as safe.
 
-###Description
+### Description
 
 `bool csas(string $str[, string ...])`
 
 Marks any given as safe for the CSAS handler
 
-###Parametes
-str
+### Parameters
+
+`str`
 
 The string that you want to mark as safe.
 
-###Return value:
+### Return value:
+
 On success, it will return true.
 On failure it returns false.
 
-###Examples
+### Examples
