@@ -28,5 +28,7 @@
 
 ### Additional Details
 
+[Current Shortcomings](https://github.com/php-csas/php-csas/wiki/Current-Shortcomings)
+
 [3rd Party Libraries Used in PHP-CSAS](https://github.com/php-csas/php-csas/wiki/3rd-Party-Libraries)
 
