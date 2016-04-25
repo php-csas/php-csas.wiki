@@ -9,6 +9,7 @@
 ```
 char *new_sanitizer_function(char *s, int *len) {
     char *sanitized;
+
     /* sanitization logic here */
     
     /* Update the length based on the new sanitized string's length */
