@@ -15,22 +15,30 @@ This project is the senior thesis project for five students (@jaredmichaelsmith,
 
 Here is a brief overview of each section. 
 
-#### Using PHP-CSAS
+#### Quickstart
 
-[Getting Started](https://github.com/php-csas/php-csas/wiki/Getting-Started) - Installing, enabling and running PHP-CSAS.
+[Getting Started](https://github.com/php-csas/php-csas/wiki/Getting-Started)
 
-[Testing](https://github.com/php-csas/php-csas/wiki/Testing) - Running tests, test results, contributing.
+[Testing](https://github.com/php-csas/php-csas/wiki/Testing)
 
-[Licensing](https://github.com/php-csas/php-csas/wiki/Licensing) - Licensing and third party licenses.
+[Compatibility](https://github.com/php-csas/php-csas/wiki/Compatibility)
 
-[Function Reference](https://github.com/php-csas/php-csas/wiki/Function-Reference)-Documentation for the php functions added by PHP-CSAS
+[Licensing](https://github.com/php-csas/php-csas/wiki/Licensing)
 
 #### Technical Details
 
-[Semantics](https://github.com/php-csas/php-csas/wiki/Semantics) - How it works and why.
+[Function Reference and PHP API](https://github.com/php-csas/php-csas/wiki/Function-Reference)
 
-[Adding Sanitizers](https://github.com/php-csas/php-csas/wiki/Adding-Sanitizers) - Instructions on how to add your own additional sanitizers to PHP-CSAS.
+[Semantics](https://github.com/php-csas/php-csas/wiki/Semantics)
 
-[The HTML Parser](https://github.com/php-csas/php-csas/wiki/HTML-Parser) - Details on the HTML parser included in PHP-CSAS.
+[The HTML Parser](https://github.com/php-csas/php-csas/wiki/HTML-Parser)
 
-[Source Files](https://github.com/php-csas/php-csas/wiki/Source-Files) - What source files exist in this extension.
+#### Developing and Extending PHP-CSAS
+
+[Source File Overview](https://github.com/php-csas/php-csas/wiki/Source-Files)
+
+[Adding Sanitizers](https://github.com/php-csas/php-csas/wiki/Adding-Sanitizers)
+
+#### Additional Details
+
+[3rd Party Libraries Used in PHP-CSAS](https://github.com/php-csas/php-csas/wiki/3rd-Party-Libraries)
