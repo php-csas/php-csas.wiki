@@ -1,4 +1,5 @@
-#How PHP-CSAS Works
+# How PHP-CSAS Works
+
 There are 4 main aspects of our app that provide the bulwark of CSAS's functionality:
 
 1. String Marking
@@ -8,6 +9,10 @@ There are 4 main aspects of our app that provide the bulwark of CSAS's functiona
 3. Function Overwriting 
 
 4. The HTML parser
+
+An overview of the semantics can be seen in the diagram below:
+
+![Semantics Diagram](https://raw.githubusercontent.com/php-csas/php-csas/gh-pages/images/csas_semantics_diagram.png)
 
 ## String Marking:
 Part of what allows CSAS to determine the potential danger of strings is it's ability to apply a label to a PHP string. This label is used to keep track of an unsafe string as it travels through the program. Whenever the string is used in the creation of a new string, like, for example, when it's used to create a sub-string, it's unsafe status is transferred on to its descendants.
