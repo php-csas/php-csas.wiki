@@ -14,7 +14,7 @@
 
 [Function Reference and PHP API](https://github.com/php-csas/php-csas/wiki/Function-Reference)
 
-[Semantics](https://github.com/php-csas/php-csas/wiki/Semantics)
+[How it Works](https://github.com/php-csas/php-csas/wiki/How-It-Works)
 
 [Sanitizers Included](https://github.com/php-csas/php-csas/wiki/Sanitizers-Included)
 
