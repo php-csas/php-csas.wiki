@@ -1,6 +1,10 @@
-- Write a new sanitizer function, add it to [`sanitizers/sanitizers.c`](https://github.com/php-csas/php-csas/blob/master/sanitizers/sanitizers.c)
 
-## Sanitizer Function API
+### Quickstart
+
+- You will write a new sanitizer function and add it to [`sanitizers/sanitizers.c`](https://github.com/php-csas/php-csas/blob/master/sanitizers/sanitizers.c).
+- Consult the [documentation page](https://github.com/php-csas/php-csas/wiki/Sanitizers-Included) on the current sanitizers to see what needs to be done.
+
+### Sanitizer Function Example API
 
 ```
 char *new_sanitizer_function(char *s, int slen) {
