@@ -24,7 +24,7 @@
 
 [Adding Sanitizers](https://github.com/php-csas/php-csas/wiki/Adding-Sanitizers)
 
-## Additional Details
+### Additional Details
 
 [3rd Party Libraries Used in PHP-CSAS](https://github.com/php-csas/php-csas/wiki/3rd-Party-Libraries)
 
