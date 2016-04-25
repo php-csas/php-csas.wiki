@@ -16,6 +16,8 @@
 
 [Semantics](https://github.com/php-csas/php-csas/wiki/Semantics)
 
+[Sanitizers Included](https://github.com/php-csas/php-csas/wiki/Sanitizers-Included)
+
 [The HTML Parser](https://github.com/php-csas/php-csas/wiki/HTML-Parser)
 
 ### Developing and Extending PHP-CSAS
