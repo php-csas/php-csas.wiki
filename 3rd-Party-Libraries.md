@@ -8,7 +8,7 @@ We used several third-party libraries in PHP-CSAS:
         - [Documentation](http://php.net/manual/en/book.taint.php)
 - CTemplate:
     - We used the HTML Parser code from this library, which is from Google. We also based some of our sanitizers off of CTemplate's sanitization functions.
-    - License: Varies, see `htmlparser/htmlparser.c`.
+    - License: Public Domain.
     - Links:
         - [Source Code](https://github.com/OlafvdSpek/ctemplate)
         - [Documentation](https://htmlpreview.github.io/?https://github.com/OlafvdSpek/ctemplate/blob/master/doc/index.html)
