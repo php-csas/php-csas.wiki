@@ -2,7 +2,7 @@ We used several third-party libraries in PHP-CSAS:
 
 - Taint:
     - We built on top of this extension to make PHP-CSAS. Much of the code in `csas.c` is from Taint. We did not make attempts to refactor the existing code unless we had to.
-    - License: PHP License, see [licensing page for more]()
+    - License: PHP License, see [licensing page](https://github.com/php-csas/php-csas/wiki/Licensing) for more.
     - Links:
         - [Source Code](https://github.com/laruence/taint)
         - [Documentation](http://php.net/manual/en/book.taint.php)
