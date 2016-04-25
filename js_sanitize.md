@@ -1,16 +1,18 @@
 js_sanitize - sanitizes JavaScript attributes
 
-###Description
+### Description
 
 `$string js_sanitize(string $string)`
 
 replaces special characters with special meaning to JavaScript with escape character equivalents.
 
-###Parameters
-string
+### Parameters
+
+`string`
 
 string you want to sanitize
 
-###Return value:
+### Return value:
 Returns sanitized string.
-###Examples
+
+### Examples
